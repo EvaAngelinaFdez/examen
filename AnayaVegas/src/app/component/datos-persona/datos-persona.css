@@ -1,0 +1,16 @@
+.btn-box {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+}
+
+.verde {
+    color: green;
+}
+
+.naranja {
+    color: orange;
+}
+
+.rojo {
+    color: red;
+}

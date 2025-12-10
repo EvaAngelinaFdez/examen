@@ -1,0 +1,13 @@
+<h1>IMC de personas</h1>
+
+@if (mensajeDesdeHijo) {
+<div>
+  {{ mensajeDesdeHijo }}
+</div>
+}
+
+<div>
+  @for (persona of personas; track persona.nombre) {
+  <app-hijo [persona]="persona" (dejarDieta)="recibirMensaje($event)"> </app-hijo>
+  }
+</div>

@@ -1,0 +1,22 @@
+ 
+ <div>
+<h2>Mi Calculador de Imc</h2>
+
+
+@for (item of recibePersonas; track $index) {
+    {{muestroPersona(item)}}<br>
+}
+
+<br>
+<button (click)="controlMuestroImc()">Calculo IMC</button>
+<br>
+@if(muestroImc){
+@for (item of recibePersonas; track $index) {
+    {{calculaImc(item)}}<br>
+}
+}
+
+<br>
+<button (click)="envioAlPapa()">Mensage Papa</button>
+
+</div>

@@ -1,0 +1,16 @@
+@for (perso of personas; track perso) {
+  <h3>Nombre: {{ perso.nombre }}</h3>
+  <p>Peso(kg): {{ perso.peso }} </p>
+  <p>Altura(m):{{ perso.altura }} </p>
+   <button (click)="pinchar2 = true">Dejar la dieta</button>
+   <button (click)="pinchar = true">Calcular IMC</button>
+   @if (pinchar) {
+     <p>{{ dietaCalcular(perso.peso, perso.altura) }}</p>
+   }
+   @if (pinchar2) {
+     <p>{{perso.nombre}} ha dejado la dieta</p>
+   }
+   
+}
+
+

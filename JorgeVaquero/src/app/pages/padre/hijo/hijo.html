@@ -1,0 +1,15 @@
+<div>
+  <h2>{{ persona.nombre }}</h2>
+  <p>Peso: {{ persona.peso }} kg</p>
+  <p>Altura: {{ persona.altura }} m</p>
+
+  <button (click)="calcularIMC()">Calcular IMC</button>
+
+  @if (imc !== null) {
+  <div>
+    <h3>IMC: {{ imc }}</h3>
+    <h2 [style.color]="color">{{ descripcion }}</h2>
+  </div>
+  }
+  <button (click)="botonDejarDieta()">Dejar dieta</button>
+</div>

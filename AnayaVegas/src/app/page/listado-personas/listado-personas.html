@@ -1,0 +1,11 @@
+<h3>IMC de Personas</h3>
+
+@if(mensaje.length !== 0) {
+    <p class="notificacion">{{mensaje}}</p>
+}
+
+<div class="listado-grid">
+    @for (personas of listado_personas; track personas) {
+        <app-datos-persona [persona]="personas" (onDejarDieta)="notificar($event)"></app-datos-persona>
+    }
+</div>

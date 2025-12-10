@@ -1,0 +1,18 @@
+<div style="border: 3px solid #f44336; padding: 15px; margin: 10px; background-color: #ffebee;">
+  <h2 style="color: #b71c1c;">Componente Padre</h2>
+
+  <hr>
+
+  <p><strong>Mensaje del Componente hijo:</strong> {{ recibirDatos }}</p>
+</div>
+
+<div class="datos-personaje">
+    <p> Nombre de la persona: {{ Persona.nombre }} </p>
+    <p> Peso: {{ Persona.peso }} </p>
+    <p> Altura: {{ Persona.altura }} </p>
+    
+    <div class="div-botones">
+        <button type="button" [disabled]="Persona.nombre" (click)="calcular()"
+            class="btn btn-success"> Calcular IMC </button>
+    </div>
+</div>

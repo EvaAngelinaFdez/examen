@@ -1,0 +1,6 @@
+@for (persona of personas; track persona) {
+    <app-muestra-personas [persona]="persona" (dejoDieta)="recibirBaja($event)"></app-muestra-personas>
+}
+
+<h1>BAJAS</h1>
+<h2>Aquí irán todas las bajas registradas.</h2>

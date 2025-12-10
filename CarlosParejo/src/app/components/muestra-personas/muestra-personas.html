@@ -1,0 +1,20 @@
+<div [hidden]="dadoBaja">
+    <p><b>Nombre:</b> {{persona.nombre}}</p>
+    <p><b>Peso:</b> {{persona.peso}} kg</p>
+    <p><b>Altura:</b> {{persona.altura}} m</p>
+    <button (click)="calcularImc() ; imcPulsado = true">Calcular IMC</button>
+    <button (click)="dejarDieta() ; dadoBaja = true">Dejar la dieta</button>
+    <div [hidden]="!imcPulsado">
+        <p><b>Índice de Masa Corporal:</b> {{imc}} @switch (estadoImc) {
+            @case ("Bajo peso") {
+                <span style="color: red">Bajo Peso</span>
+            } @case ("Normal") {
+                <span style="color: green">Normal</span>
+            } @case ("Sobrepeso") {
+                <span style="color: orange">Sobrepeso</span>
+            } @case ("Obesidad") {
+                <span style="color: red">Obesidad</span>
+            }
+        }</p>
+    </div>
+</div>

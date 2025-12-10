@@ -1,0 +1,11 @@
+@if (imc !== 0) {
+    <p><b>IMC: {{imc.toFixed(2)}} <span [class]="tag_class">{{descripcion}}</span></b> </p>
+}
+
+<p><b>Nombre: </b> <span> {{persona.nombre}} </span></p>
+<p><b>Peso (kg): </b> <span> {{persona.peso}} </span></p>
+<p><b>Altura (m): </b> <span> {{persona.altura}} </span></p>
+<div class="btn-box">
+    <button (click)="calcularImc()">Calcular IMC</button>
+    <button (click)="dejarDieta()">Dejar la Dieta</button>
+</div>
